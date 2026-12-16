@@ -24,7 +24,7 @@ You need to click on the mod icon, which will open its description (you can also
 
 ## Как использовать? (RU)
 
-**Для этого нам необходим мож Mod Menu**
+**Для этого нам необходим мод Mod Menu**
 
 CurseForge - https://www.curseforge.com/minecraft/mc-mods/modmenu
 
