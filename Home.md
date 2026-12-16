@@ -15,3 +15,5 @@ while also ensuring a safe landing using techniques like "MLG" (water bucket clu
 <img width="667" height="420" alt="elytra" src="https://github.com/user-attachments/assets/e47fe73b-16f7-4158-8cae-7a0769aa927f" />
 
 <img width="667" height="420" alt="elytra_in_nether" src="https://github.com/user-attachments/assets/1cdc489d-af96-42a3-98a1-c534a08a8cbb" />
+
+You’ve scrolled all the way here??? Hah nice
