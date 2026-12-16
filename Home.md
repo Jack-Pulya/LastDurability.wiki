@@ -1,0 +1,17 @@
+Welcome to the LastDurability wiki!
+
+Now your items are completely safe!
+This mod automatically switches your current tool to a spare one; if no spare is available, it moves the tool to an empty slot—or, if there are no empty slots, it blocks your attack.
+
+<img width="1134" height="640" alt="pickaxe" src="https://github.com/user-attachments/assets/40ec5c57-1a43-4cfe-9647-bd931d1eb11b" />
+
+<img width="1134" height="640" alt="axe" src="https://github.com/user-attachments/assets/37ad866f-761e-48df-9da6-fecca4f5289e" />
+
+<img width="1134" height="640" alt="sword_gg" src="https://github.com/user-attachments/assets/e51b8b58-2071-461b-9fcc-f966ca833f74" />
+
+As for elytra, it’s a different story: the mod automatically selects the best chestplate in your inventory and equips it,
+while also ensuring a safe landing using techniques like "MLG" (water bucket clutch), a boat, or powdered snow.
+
+<img width="1134" height="640" alt="elytra" src="https://github.com/user-attachments/assets/e47fe73b-16f7-4158-8cae-7a0769aa927f" />
+
+<img width="1134" height="640" alt="elytra_in_nether" src="https://github.com/user-attachments/assets/1cdc489d-af96-42a3-98a1-c534a08a8cbb" />
