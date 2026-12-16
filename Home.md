@@ -1,7 +1,7 @@
 ## Welcome to the LastDurability wiki!
 
-*Now your items are completely safe!
-This mod automatically switches your current tool to a spare one; if no spare is available, it moves the tool to an empty slot—or, if there are no empty slots, it blocks your attack.*
+**Now your items are completely safe!
+This mod automatically switches your current tool to a spare one; if no spare is available, it moves the tool to an empty slot - or, if there are no empty slots, it blocks your attack.**
 
 <img width="1134" height="640" alt="pickaxe" src="https://github.com/user-attachments/assets/40ec5c57-1a43-4cfe-9647-bd931d1eb11b" />
 
