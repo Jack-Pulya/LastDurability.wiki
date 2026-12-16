@@ -9,8 +9,8 @@ This mod automatically switches your current tool to a spare one; if no spare is
 
 <img width="667" height="420" alt="sword_gg" src="https://github.com/user-attachments/assets/e51b8b58-2071-461b-9fcc-f966ca833f74" />
 
-*As for elytra, it’s a different story: the mod automatically selects the best chestplate in your inventory and equips it,
-while also ensuring a safe landing using techniques like "MLG" (water bucket clutch), a boat, or powdered snow.*
+**As for elytra, it’s a different story: the mod automatically selects the best chestplate in your inventory and equips it,
+while also ensuring a safe landing using techniques like "MLG" (water bucket clutch), a boat, or powdered snow.**
 
 <img width="667" height="420" alt="elytra" src="https://github.com/user-attachments/assets/e47fe73b-16f7-4158-8cae-7a0769aa927f" />
 
